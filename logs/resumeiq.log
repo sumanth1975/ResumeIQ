@@ -1,0 +1,520 @@
+2026-06-07 16:06:15,464 - __main__ - INFO - ResumeIQ v1.0.0 initialized
+2026-06-07 16:06:15,494 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:06:15,497 - sentence_transformers.base.model - INFO - No device provided, using cpu
+2026-06-07 16:06:15,970 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-07 16:06:15,972 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-07 16:06:16,030 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:16,090 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:16,376 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-07 16:06:16,410 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:16,470 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:16,484 - sentence_transformers.base.model - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-06-07 16:06:16,881 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-07 16:06:16,936 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:17,372 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-06-07 16:06:17,412 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md "HTTP/1.1 200 OK"
+2026-06-07 16:06:17,476 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md "HTTP/1.1 200 OK"
+2026-06-07 16:06:17,838 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-07 16:06:17,901 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:18,310 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-07 16:06:18,385 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:18,432 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:18,803 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-06-07 16:06:19,124 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-07 16:06:19,176 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:19,232 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:19,603 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-06-07 16:06:20,094 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/xet-read-token/1110a243fdf4706b3f48f1d95db1a4f5529b4d41 "HTTP/1.1 200 OK"
+2026-06-07 16:06:39,159 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-06-07 16:06:39,443 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-06-07 16:06:39,749 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-06-07 16:06:40,082 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-06-07 16:06:40,405 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-07 16:06:40,442 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:40,514 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:40,879 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-07 16:06:40,936 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:41,368 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-07 16:06:41,408 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:41,842 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-07 16:06:41,896 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:42,323 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-06-07 16:06:42,642 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-06-07 16:06:42,960 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/vocab.txt "HTTP/1.1 307 Temporary Redirect"
+2026-06-07 16:06:43,019 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/vocab.txt "HTTP/1.1 200 OK"
+2026-06-07 16:06:43,076 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/vocab.txt "HTTP/1.1 200 OK"
+2026-06-07 16:06:43,441 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-07 16:06:43,495 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:43,564 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:44,088 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-06-07 16:06:44,401 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/special_tokens_map.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-07 16:06:44,466 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/special_tokens_map.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:44,532 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/special_tokens_map.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:44,830 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-06-07 16:06:45,205 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-07 16:06:45,254 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:45,304 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-06-07 16:06:45,676 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-06-07 16:06:45,710 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:25:14,503 - __main__ - INFO - ResumeIQ v1.0.0 initialized
+2026-06-07 16:25:14,752 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:25:14,754 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:27:48,467 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:27:48,467 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:34:56,444 - __main__ - INFO - ResumeIQ v1.0.0 initialized
+2026-06-07 16:34:56,459 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:34:56,459 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:34:56,586 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:34:56,587 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:35:26,100 - __main__ - INFO - ResumeIQ v1.0.0 initialized
+2026-06-07 16:35:26,116 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:35:26,116 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:35:26,254 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:35:26,255 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:24,132 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:24,134 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:24,290 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:24,290 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:31,158 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:31,160 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:31,222 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:31,224 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:31,367 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:31,367 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:31,549 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:31,549 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:35,790 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:35,790 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:35,907 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:35,907 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:35,959 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:36,053 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:36,055 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:36,676 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:36,677 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:36,795 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:36,795 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:36,839 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:36,843 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:36,846 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:37,487 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:37,489 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:37,586 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:37,586 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:37,625 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:37,627 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:37,629 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:38,038 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:38,039 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:38,134 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:38,134 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:38,180 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:38,182 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:38,187 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:38,606 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:38,606 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:38,842 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:38,843 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:38,882 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:38,882 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:38,882 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:39,604 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:39,604 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:39,712 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:39,712 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:39,753 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:39,753 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:39,758 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:40,169 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:40,169 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:40,301 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:40,301 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:40,346 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:40,350 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:40,355 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:40,700 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:40,702 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:40,936 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:40,936 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:40,971 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:40,973 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:40,977 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:41,109 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:41,112 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:41,212 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:41,212 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:41,255 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:41,258 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:41,258 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:41,368 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:41,368 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:41,568 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:41,568 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:41,618 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:41,618 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:41,618 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:41,716 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:41,716 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:41,816 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:41,816 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:41,876 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:41,878 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:41,882 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:42,095 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:42,096 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:42,199 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:42,199 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:42,250 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:42,250 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:42,257 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:42,598 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:42,598 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:42,821 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:42,821 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:42,858 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:42,860 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:42,864 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:43,402 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:43,402 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:43,524 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:43,524 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:43,566 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:43,570 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:43,573 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:43,995 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:43,995 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:44,106 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:44,106 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:44,146 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:44,147 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:44,149 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:44,697 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:44,698 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:44,800 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:44,800 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:44,838 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:44,838 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:44,844 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:45,282 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:45,284 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:45,396 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:45,396 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:45,434 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:45,436 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:45,439 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:51,576 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:51,576 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:51,691 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:51,691 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:51,730 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:51,732 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:51,736 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:52,381 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:52,381 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:52,490 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:52,490 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:52,529 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:52,532 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:52,535 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:52,909 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:52,909 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:53,010 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:53,010 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:53,048 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:53,050 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:53,054 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:55,623 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:55,624 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:55,733 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:55,733 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:55,772 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:55,774 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:55,778 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:56,156 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:56,156 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:56,273 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:56,273 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:56,313 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:56,317 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:56,322 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:56,655 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:56,656 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:56,769 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:56,769 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:56,922 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:56,923 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:56,926 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:57,226 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:57,226 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:57,350 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:57,466 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:57,501 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:57,504 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:57,504 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:58,106 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:58,106 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:58,236 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:58,236 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:58,277 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:58,280 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:58,283 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:58,736 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:58,737 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:58,836 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:58,836 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:58,878 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:58,880 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:58,885 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:38:59,424 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:38:59,424 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:38:59,533 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:38:59,533 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:38:59,575 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:38:59,578 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:38:59,582 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:39:03,283 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:03,284 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:03,384 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:03,384 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:03,426 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:39:03,429 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:39:03,433 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:39:03,948 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:03,948 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:04,046 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:04,046 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:04,095 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:39:04,095 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:39:04,099 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:39:04,662 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:04,662 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:04,750 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:04,750 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:04,799 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:39:04,800 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:39:04,800 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:39:05,233 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:05,233 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:05,329 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:05,329 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:05,367 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:39:05,367 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:39:05,374 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:39:05,817 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:05,817 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:06,025 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:06,025 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:06,064 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:39:06,067 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:39:06,067 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:39:06,514 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:06,514 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:06,615 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:06,615 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:06,656 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:39:06,659 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:39:06,661 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:39:07,188 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:07,189 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:07,281 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:07,281 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:07,327 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:39:07,331 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:39:07,335 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:39:38,537 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:38,537 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:38,632 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:38,632 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:38,678 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:39:38,680 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:39:38,684 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:39:39,089 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:39,090 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:39,198 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:39,198 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:39,245 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:39:39,247 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:39:39,251 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:39:39,822 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:39,822 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:39,918 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:39,918 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:39,955 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:39:39,958 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:39:39,962 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:39:40,204 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:40,205 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:40,451 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:40,451 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:40,489 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:39:40,492 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:39:40,496 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:39:42,498 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:42,498 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:42,606 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:42,606 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:42,645 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:39:42,647 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:39:42,647 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:39:43,993 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:43,993 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:44,093 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:44,093 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:44,131 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:39:44,133 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:39:44,135 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:39:45,722 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:45,724 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:45,825 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:45,825 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:45,869 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:39:45,871 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:39:45,875 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:39:47,002 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:47,002 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:47,108 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:47,108 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:47,148 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:39:47,152 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:39:47,156 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:39:47,629 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:47,629 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:47,732 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:47,732 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:47,884 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:47,885 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:47,987 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:47,987 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:52,171 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:39:52,171 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:39:52,292 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:39:52,292 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:39:52,332 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:39:52,337 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:39:52,339 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:01,750 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:01,750 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:01,860 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:01,860 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:01,897 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:01,901 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:01,906 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:02,609 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:02,609 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:02,726 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:02,726 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:02,761 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:02,761 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:02,766 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:03,980 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:03,980 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:04,090 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:04,090 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:04,135 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:04,138 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:04,140 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:04,491 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:04,491 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:04,629 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:04,629 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:04,678 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:04,680 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:04,685 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:05,147 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:05,147 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:05,411 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:05,411 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:05,457 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:05,461 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:05,465 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:07,483 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:07,483 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:07,606 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:07,606 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:07,643 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:07,646 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:07,650 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:10,320 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:10,324 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:10,435 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:10,435 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:10,472 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:10,474 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:10,477 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:10,834 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:10,834 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:10,937 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:10,937 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:10,981 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:10,986 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:10,989 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:11,235 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:11,236 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:11,351 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:11,351 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:11,390 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:11,393 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:11,397 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:22,144 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:22,144 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:22,256 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:22,256 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:22,290 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:22,290 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:22,301 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:22,594 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:22,601 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:22,701 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:22,701 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:22,740 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:22,742 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:22,746 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:29,619 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:29,625 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:29,737 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:29,737 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:29,782 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:29,785 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:29,789 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:30,088 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:30,089 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:30,186 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:30,186 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:30,239 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:30,242 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:30,247 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:30,749 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:30,750 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:30,952 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:30,952 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:30,992 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:30,994 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:30,998 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:31,395 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:31,397 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:31,495 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:31,496 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:31,532 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:31,535 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:31,537 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:37,010 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:37,010 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:37,111 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:37,111 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:37,154 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:37,157 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:37,162 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:37,478 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:37,479 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:37,577 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:37,577 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:37,621 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:37,624 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:37,624 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
+2026-06-07 16:40:38,093 - core.jd_matcher - INFO - Loading model: all-MiniLM-L6-v2
+2026-06-07 16:40:38,093 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-07 16:40:38,336 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device: cpu
+2026-06-07 16:40:38,336 - core.jd_matcher - INFO - Model loaded successfully
+2026-06-07 16:40:38,374 - core.text_extractor - INFO - Successfully extracted 1867 characters from DOCX
+2026-06-07 16:40:38,382 - core.resume_parser - INFO - Successfully parsed resume: 215 words
+2026-06-07 16:40:38,383 - core.ats_scoring - INFO - ATS Score calculated: 38.5 (Needs Improvement)
